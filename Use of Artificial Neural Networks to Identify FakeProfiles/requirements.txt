@@ -1,0 +1,9 @@
+Python 3.7
+==========================
+pip install django==2.2.7
+pip install pandas==0.24.2
+pip install scikit-learn==0.22.1
+pip install keras==2.3.1
+pip install tensorflow==1.14.0
+pip install protobuf==3.16.0
+
